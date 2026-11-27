@@ -1,0 +1,59 @@
+{
+  "sectors": {
+    "pass-a": {
+      "views": [
+        "rad-a",
+        "cam1"
+      ],
+      "bearing": [
+        3,
+        21
+      ]
+    },
+    "pass-b": {
+      "views": [
+        "rad-b",
+        "cam1",
+        "cam2"
+      ],
+      "bearing": [
+        18,
+        42
+      ]
+    },
+    "road": {
+      "views": [
+        "rad-b",
+        "cam2"
+      ],
+      "bearing": [
+        37,
+        73
+      ]
+    }
+  },
+  "cameras": {
+    "cam1": {
+      "pan_s": 4,
+      "check_s": 3,
+      "cooldown_s": 8,
+      "max_on_s": 23
+    },
+    "cam2": {
+      "pan_s": 7,
+      "check_s": 3,
+      "cooldown_s": 7,
+      "max_on_s": 20
+    }
+  },
+  "route_observation": {
+    "min_sources": 2,
+    "from": 0,
+    "until": 90
+  },
+  "media": {
+    "frames/clip-1.pgm": "9ddb5b885c8571500ec20e31affc20f8d3c675a4334bbffe41992a937ebe0046",
+    "frames/clip-2.pgm": "1640e905cd2cdee823c70392f10a80d6269a52d4d07b9dd7ec2ffc2b6746759c",
+    "frames/clip-3.pgm": "d77306fbad30263d011fe64cda733b80ebbb4f1dac25c693af4f28dd85887ddb"
+  }
+}

@@ -1,0 +1,17 @@
+{"received": 0, "kind": "open", "source": "desk", "data": {"id": "n1", "sectors": ["pass-a", "pass-b"], "priority": "pass-a"}}
+{"received": 9, "kind": "fov_ready", "source": "cam1", "data": {"boot": 2, "pan": "a1", "sector": "pass-a", "angle": [3, 22], "from": 9}}
+{"received": 11, "kind": "track", "source": "rad-a", "data": {"id": "a8", "time": [10, 19], "bearing": [17, 23], "direction": "outward"}}
+{"received": 13, "kind": "track", "source": "rad-b", "data": {"id": "b4", "time": [12, 22], "bearing": [19, 25], "direction": "outward"}}
+{"received": 14, "kind": "track", "source": "rad-b", "data": {"id": "b9", "time": [14, 29], "bearing": [41, 48], "direction": "parallel-road"}}
+{"received": 15, "kind": "priority", "source": "desk", "data": {"sector": "pass-b", "reason": "repeat_crossing"}}
+{"received": 17, "kind": "pan_accepted", "source": "cam1", "data": {"pan": "b1", "sector": "pass-b", "boot": 2}}
+{"received": 19, "kind": "clip", "source": "cam1", "data": {"id": "clip-1", "pan": "a1", "frames": [26, 43], "boot": 2, "time": [11, 17], "bearing": [17, 22], "file": "frames/clip-1.pgm"}}
+{"received": 22, "kind": "pan_accepted", "source": "cam2", "data": {"pan": "b2", "sector": "pass-b", "boot": 3}}
+{"received": 24, "kind": "offline", "source": "cam1", "data": {"boot": 2}}
+{"received": 28, "kind": "clip", "source": "cam2", "data": {"id": "clip-2", "pan": "b2", "frames": [1, 4], "boot": 3, "time": [25, 28], "bearing": [34, 42], "file": "frames/clip-2.pgm"}}
+{"received": 33, "kind": "fov_ready", "source": "cam2", "data": {"pan": "b2", "boot": 3, "sector": "pass-b", "angle": [30, 46], "from": 31}}
+{"received": 39, "kind": "fov_ready", "source": "cam1", "data": {"pan": "b1", "boot": 2, "sector": "pass-a", "angle": [11, 24], "from": 23}}
+{"received": 42, "kind": "summary", "source": "desk", "data": {"id": "n1", "as_of": 40}}
+{"received": 51, "kind": "clip", "source": "cam2", "data": {"id": "clip-3", "pan": "b2", "frames": [29, 51], "boot": 3, "time": [34, 41], "bearing": [35, 42], "file": "frames/clip-3.pgm"}}
+{"received": 54, "kind": "track", "source": "rad-b", "data": {"id": "b12", "time": [34, 43], "bearing": [32, 41], "direction": "outward"}}
+{"received": 61, "kind": "zoom_corrected", "source": "cam2", "data": {"pan": "b2", "from": 37, "angle": [34, 43], "boot": 3}}
